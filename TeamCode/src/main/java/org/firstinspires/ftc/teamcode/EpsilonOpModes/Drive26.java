@@ -1,5 +1,4 @@
-package org.firstinspires.ftc.teamcode.EpsilonOpModes;
-
+//package org.firstinspires.ftc.teamcode.EpsilonOpModes;
 import static org.firstinspires.ftc.teamcode.SubSystemsAndMORE.GlobalVar.team;
 
 import com.acmerobotics.roadrunner.Pose2d;
@@ -65,9 +64,8 @@ public class Drive26 extends LinearOpMode {
                 double currentY = getCurrentY(sigma, currentX);
 
 //                double currentX = sigma.position.x;
-//                double currentY = sigma.position.y;
-                double currentHeading = sigma.heading.log();
-                double pinpoint_error = Math.atan2(currentX,currentY);
+                double currentY = sigma.position.y;double currentHeading = sigma.heading.log();
+               double pinpoint_error = Math.atan2(currentX,currentY);
 
 
                 //
